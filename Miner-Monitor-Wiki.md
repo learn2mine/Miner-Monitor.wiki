@@ -6,7 +6,7 @@ Right now this project is in extreme development mode. And will be very honest. 
 ## Redesign the get-miner-values file in NodeJS
 * ### Make the file easier to customize for your needs and use
 ## Design the server
-* Make it have a very modular design to be able to have more features added very easily
-* Make it so the front-end can very easily control which mqtt variables it wants and also maybe the miner settings.
+* ### Make it have a very modular design to be able to have more features added very easily
+* ### Make it so the front-end can very easily control which mqtt variables it wants and also maybe the miner settings.
 ## Design the front-end
-* Make it have a very nice intuitive design that makes it very easy to see what info your looking at and very easy to change that info
+* ### Make it have a very nice intuitive design that makes it very easy to see what info your looking at and very easy to change that info
